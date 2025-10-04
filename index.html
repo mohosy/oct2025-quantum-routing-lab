@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quantum Routing Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1>Quantum Routing Lab</h1>
+        <p>Dynamic network path optimization under fluctuating link congestion.</p>
+      </header>
+
+      <section class="controls">
+        <label>
+          Nodes
+          <input id="nodeCount" type="range" min="14" max="48" value="26" />
+          <span id="nodeCountValue">26</span>
+        </label>
+
+        <label>
+          Congestion Volatility
+          <input id="volatility" type="range" min="1" max="100" value="48" />
+          <span id="volatilityValue">48</span>
+        </label>
+
+        <label>
+          Source
+          <select id="source"></select>
+        </label>
+
+        <label>
+          Destination
+          <select id="target"></select>
+        </label>
+
+        <button id="regenerate">Regenerate Topology</button>
+        <button id="optimize">Optimize Route</button>
+        <button id="burst">Run Packet Burst</button>
+      </section>
+
+      <canvas id="network" width="1180" height="660"></canvas>
+      <p id="status">Build a topology and optimize a route.</p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
